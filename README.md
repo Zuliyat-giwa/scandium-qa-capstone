@@ -29,9 +29,15 @@ Rova AI marked the login test and the negative bill payment test as passed, alth
 | [docs](docs) | [Test plan](docs/test-plan.md), [final QA report](docs/final-qa-report.md), [project documentation](docs/project-documentation.md) |
 | [defects](defects) | [Bug report](defects/bug-report.md) with steps and screenshots, also as [CSV](defects/bug-report.csv) |
 | [rova-ai](rova-ai) | [Prompts](rova-ai/prompts.md), [run evidence](rova-ai/run-evidence.md), [findings and verification](rova-ai/findings-and-verification.md), [end-to-end workflows](rova-ai/end-to-end-workflows.md) |
-| [api-testing](api-testing) | [Setup](api-testing/setup.md), [test cases](api-testing/test-cases.md), [regression suite](api-testing/regression-suite.md), [execution report](api-testing/execution-report.md) |
+| [api-testing](api-testing) | [Setup](api-testing/setup.md), [test cases](api-testing/test-cases.md), [regression suite](api-testing/regression-suite.md), [execution report](api-testing/execution-report.md), [Postman collection](api-testing/ReqRes_API_Capstone.postman_collection.json) |
 
 Start with the [final QA report](docs/final-qa-report.md) for the full picture, or the [bug report](defects/bug-report.md) for the defects.
+
+## Running the API collection
+
+Import [ReqRes_API_Capstone.postman_collection.json](api-testing/ReqRes_API_Capstone.postman_collection.json) into Postman or Scandium. `base_url` and `api_key` are already set, and the key is the public ReqRes demo key.
+
+The file holds the requests only. The checks were added in Scandium, and the expected result for each request is in the [test cases](api-testing/test-cases.md).
 
 ## Limitations
 

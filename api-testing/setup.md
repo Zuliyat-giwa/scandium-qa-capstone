@@ -100,3 +100,4 @@ Scandium offers these built-in checks: status code, response header, response bo
 
 - The API Test Cases sheet lists all 21 cases with their actual results.
 
+- The importable Postman collection is [ReqRes_API_Capstone.postman_collection.json](ReqRes_API_Capstone.postman_collection.json).
